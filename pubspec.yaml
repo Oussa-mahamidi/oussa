@@ -1,0 +1,37 @@
+name: daftar_al_ostadh
+description: "دفتر الأستاذ الإلكتروني - تطبيق أندرويد لإدارة الدفتر اليومي والتلاميذ والتقويم المستمر دون إنترنت."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.19.0
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  flutter_riverpod: ^2.5.1
+  image_picker: ^1.1.2
+  file_picker: ^8.0.7
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  archive: ^3.6.1
+  share_plus: ^10.0.2
+  local_auth: ^2.3.0
+  flutter_secure_storage: ^9.2.2
+  crypto: ^3.0.3
+  excel: ^4.0.6
+  uuid: ^4.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
